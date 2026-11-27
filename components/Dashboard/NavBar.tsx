@@ -243,7 +243,7 @@ export default function NavBar({ session }: { session: Session }) {
 
               <div>
                 <p className="text-lg font-semibold tracking-[0.18em] text-[#F0EBE0]">
-                  Touchline
+                  Serafine
                 </p>
                 <p className="text-[9px] tracking-[0.25em] text-[#8C8375]">
                   WELLNESS & CARE

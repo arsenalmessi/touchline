@@ -1,11 +1,11 @@
 export const siteConfig = {
-  name: "Touchline ",
-  url: "https://Touchline.com",
+  name: "Serafine ",
+  url: "https://Serafine.vercel.app",
   ogImage: "/icon.png",
   description:
-    "Touchline revolutionises wellness staffing in the Zim, offering instant connections between wellness professionals and clients. Our platform ensures you find the right professional =seamlessly, anytime.",
+    "Serafine revolutionises wellness staffing in the Zim, offering instant connections between wellness professionals and clients. Our platform ensures you find the right professional =seamlessly, anytime.",
   links: {
-    twitter: "https://twitter.com/Touchline",
+    twitter: "https://twitter.com/Serafine",
    
   },
 };

@@ -25,7 +25,7 @@ export default function ContactPage() {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    const mailto = `mailto:support@touchline.com?subject=${encodeURIComponent(
+    const mailto = `mailto:support@Serafine.com?subject=${encodeURIComponent(
       form.subject
     )}&body=${encodeURIComponent(
       `Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`
@@ -76,12 +76,12 @@ export default function ContactPage() {
 
             <p className="mt-7 max-w-md text-sm leading-7 text-[#f0ebe0]/50">
               Have a question, need assistance or want to learn more about
-              Touchline? We would love to hear from you.
+              Serafine? We would love to hear from you.
             </p>
 
             <div className="mt-14 space-y-8">
               <a
-                href="mailto:support@touchline.com"
+                href="mailto:support@Serafine.com"
                 className="group flex items-start gap-5"
               >
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#b8924a]/30 text-[#b8924a] transition group-hover:bg-[#b8924a] group-hover:text-[#050403]">
@@ -93,7 +93,7 @@ export default function ContactPage() {
                     Email us
                   </p>
                   <p className="mt-2 text-sm transition group-hover:text-[#b8924a]">
-                    support@touchline.com
+                    support@Serafine.com
                   </p>
                 </div>
               </a>

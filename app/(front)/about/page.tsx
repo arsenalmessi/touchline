@@ -118,7 +118,7 @@ export default function AboutPage() {
 
           <div className="mt-12 grid gap-10 border-t border-white/10 pt-8 md:grid-cols-2 md:items-end">
             <p className="max-w-xl text-lg leading-8 text-[#f0ebe0]/65">
-              Touchline is a service discovery and advertising platform
+              Serafine is a service discovery and advertising platform
               designed to bring people and independent service providers
               closer together.
             </p>
@@ -155,7 +155,7 @@ export default function AboutPage() {
             </p>
 
             <p>
-              Touchline was created to help bridge that gap. We provide a
+              Serafine was created to help bridge that gap. We provide a
               platform where service providers can present their offerings
               and where clients can discover services that meet their needs.
             </p>
@@ -183,7 +183,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto mb-16 max-w-2xl text-center">
             <span className="text-[10px] uppercase tracking-[0.35em] text-[#b8924a]">
-              The Touchline experience
+              The Serafine experience
             </span>
             <h2 className="mt-5 font-serif text-4xl sm:text-5xl">
               Simple connections.
@@ -239,7 +239,7 @@ export default function AboutPage() {
 
           <p className="mx-auto mt-7 max-w-xl text-sm leading-7 text-[#f0ebe0]/50">
             Discover services, showcase your skills and connect with new
-            opportunities through Touchline.
+            opportunities through Serafine.
           </p>
 
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
@@ -247,7 +247,7 @@ export default function AboutPage() {
               href="/search"
               className="inline-flex items-center justify-center gap-3 bg-[#b8924a] px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#050403] transition hover:bg-[#d0ad68]"
             >
-              Explore Touchline
+              Explore Serafine
               <ArrowRight size={16} />
             </Link>
 

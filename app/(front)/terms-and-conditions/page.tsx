@@ -18,12 +18,12 @@ const sections = [
     content: (
       <>
         <p>
-          Welcome to Touchline. These Terms and Conditions govern your access
-          to and use of the Touchline website, applications and associated
+          Welcome to Serafine. These Terms and Conditions govern your access
+          to and use of the Serafine website, applications and associated
           services (collectively referred to as the "Platform").
         </p>
         <p>
-          Touchline operates as an online platform connecting clients with
+          Serafine operates as an online platform connecting clients with
           independent service providers in Zimbabwe and South Africa.
         </p>
         <p>
@@ -45,11 +45,11 @@ const sections = [
       <>
         <p>For purposes of these Terms:</p>
         <ul>
-          <li><strong>Touchline:</strong> Refers to the business operating the platform.</li>
-          <li><strong>Platform:</strong> Refers to the Touchline website and associated digital services.</li>
-          <li><strong>User:</strong> Any individual accessing or using Touchline.</li>
-          <li><strong>Client:</strong> An individual using Touchline to discover or access services.</li>
-          <li><strong>Service Provider:</strong> An independent individual or business advertising services on Touchline.</li>
+          <li><strong>Serafine:</strong> Refers to the business operating the platform.</li>
+          <li><strong>Platform:</strong> Refers to the Serafine website and associated digital services.</li>
+          <li><strong>User:</strong> Any individual accessing or using Serafine.</li>
+          <li><strong>Client:</strong> An individual using Serafine to discover or access services.</li>
+          <li><strong>Service Provider:</strong> An independent individual or business advertising services on Serafine.</li>
           <li><strong>Account:</strong> A registered user profile.</li>
           <li><strong>Content:</strong> Photographs, descriptions, reviews, advertisements and other submitted material.</li>
           <li><strong>Subscription:</strong> A paid membership, advertising package or premium feature.</li>
@@ -64,14 +64,14 @@ const sections = [
       <>
         <h4>Acceptance of Terms</h4>
         <p>
-          By accessing or using Touchline, you are deemed to have accepted
+          By accessing or using Serafine, you are deemed to have accepted
           these Terms and Conditions. Registration may require you to
           expressly confirm acceptance.
         </p>
         <h4>Age Restrictions</h4>
         <p>
           You must be at least 18 years old to register for, access or use
-          Touchline. We reserve the right to request age verification and
+          Serafine. We reserve the right to request age verification and
           suspend accounts where there is reasonable suspicion of underage
           use.
         </p>
@@ -84,7 +84,7 @@ const sections = [
         </p>
         <h4>Right to Refuse or Terminate Accounts</h4>
         <p>
-          Touchline may refuse registrations, suspend accounts, remove
+          Serafine may refuse registrations, suspend accounts, remove
           listings or restrict access where users violate these Terms,
           provide false information, engage in fraudulent activity or
           compromise the security of the Platform.
@@ -98,7 +98,7 @@ const sections = [
     content: (
       <>
         <p>
-          Touchline operates as an online advertising and service-discovery
+          Serafine operates as an online advertising and service-discovery
           platform connecting clients with independent service providers.
         </p>
         <p>The Platform may offer:</p>
@@ -114,13 +114,13 @@ const sections = [
         <h4>Independent Service Providers</h4>
         <p>
           Service providers operate independently and are not automatically
-          employees, agents, partners or representatives of Touchline.
+          employees, agents, partners or representatives of Serafine.
           Agreements for services are entered into directly between clients
           and providers.
         </p>
         <h4>No Guarantee of Service Quality</h4>
         <p>
-          Touchline does not guarantee the quality, suitability, availability
+          Serafine does not guarantee the quality, suitability, availability
           or accuracy of services advertised. Users should conduct their own
           checks before engaging any provider.
         </p>
@@ -138,7 +138,7 @@ const sections = [
     title: "Service Provider Responsibilities",
     content: (
       <>
-        <p>Service providers using Touchline agree to:</p>
+        <p>Service providers using Serafine agree to:</p>
         <ul>
           <li>Be legally entitled to advertise and provide their services.</li>
           <li>Provide accurate profile and business information.</li>
@@ -168,7 +168,7 @@ const sections = [
           <li>Communicate respectfully with service providers.</li>
           <li>Respect the privacy and personal boundaries of others.</li>
           <li>Not harass, threaten, intimidate or exploit other users.</li>
-          <li>Not misuse contact information obtained through Touchline.</li>
+          <li>Not misuse contact information obtained through Serafine.</li>
           <li>Conduct appropriate checks before engaging a provider.</li>
           <li>Comply with agreements entered into directly with providers.</li>
         </ul>
@@ -181,7 +181,7 @@ const sections = [
     content: (
       <>
         <p>
-          Touchline may offer free and paid account options. Certain
+          Serafine may offer free and paid account options. Certain
           functionality may only be available through paid subscriptions
           or advertising packages.
         </p>
@@ -203,7 +203,7 @@ const sections = [
         </p>
         <h4>Changes to Features</h4>
         <p>
-          Touchline may introduce, modify or discontinue features where
+          Serafine may introduce, modify or discontinue features where
           reasonably necessary. Material changes affecting active paid
           subscriptions will be handled in accordance with applicable law.
         </p>
@@ -218,7 +218,7 @@ const sections = [
         <p>
           Payments for subscriptions, advertising packages and other paid
           features may be made through payment methods supported by
-          Touchline, including:
+          Serafine, including:
         </p>
         <ul>
           <li>Bank transfers and EFT.</li>
@@ -229,11 +229,11 @@ const sections = [
         <h4>Payment Confirmation</h4>
         <p>
           Payment is considered received once confirmed by the relevant
-          payment provider or reflected in Touchline's designated account.
+          payment provider or reflected in Serafine's designated account.
         </p>
         <h4>Currency</h4>
         <p>
-          Touchline may display and accept payments in supported currencies,
+          Serafine may display and accept payments in supported currencies,
           including USD and South African Rand (ZAR). Users are responsible
           for applicable bank charges and conversion fees.
         </p>
@@ -266,7 +266,7 @@ const sections = [
         <ul>
           <li>A payment was duplicated.</li>
           <li>A payment was made in error and not processed.</li>
-          <li>Touchline cannot provide a purchased service.</li>
+          <li>Serafine cannot provide a purchased service.</li>
           <li>A technical issue prevents delivery of a paid feature.</li>
           <li>A payment was unauthorised or fraudulent.</li>
           <li>A refund is required by applicable law.</li>
@@ -289,7 +289,7 @@ const sections = [
           confirmation.
         </p>
         <p>
-          Touchline will make reasonable efforts to resolve activation
+          Serafine will make reasonable efforts to resolve activation
           issues within one business day. Users should contact support
           if a purchased feature is unavailable.
         </p>
@@ -305,7 +305,7 @@ const sections = [
     title: "Provision and Modification of Services",
     content: (
       <p>
-        Touchline may introduce new features, modify existing services,
+        Serafine may introduce new features, modify existing services,
         remove outdated functionality, temporarily suspend access for
         maintenance or discontinue parts of the Platform where reasonably
         necessary. Where practicable, we will provide notice of significant
@@ -320,7 +320,7 @@ const sections = [
     content: (
       <>
         <p>
-          Touchline takes the protection of personal information seriously
+          Serafine takes the protection of personal information seriously
           and will implement reasonable measures to protect information
           collected, stored or processed through the Platform.
         </p>
@@ -359,9 +359,9 @@ const sections = [
     title: "Third-Party Websites and Services",
     content: (
       <p>
-        Touchline may contain links to external websites, payment gateways
+        Serafine may contain links to external websites, payment gateways
         and social media platforms. These services operate independently.
-        Touchline does not control or accept responsibility for their
+        Serafine does not control or accept responsibility for their
         content, availability, security or privacy practices. Users should
         review the applicable third-party terms and policies.
       </p>
@@ -383,13 +383,13 @@ const sections = [
           it does not violate applicable laws or third-party rights.
         </p>
         <p>
-          By submitting content, you grant Touchline a non-exclusive,
+          By submitting content, you grant Serafine a non-exclusive,
           worldwide, royalty-free licence to host, store, display and
           reproduce that content as reasonably necessary to operate and
           promote the Platform.
         </p>
         <p>
-          Touchline reserves the right to remove content that violates
+          Serafine reserves the right to remove content that violates
           these Terms or applicable law.
         </p>
       </>
@@ -425,7 +425,7 @@ const sections = [
     title: "Restrictions on Multiple Accounts",
     content: (
       <p>
-        Touchline may limit the number of accounts an individual or
+        Serafine may limit the number of accounts an individual or
         business can register. Multiple accounts must not be used to
         manipulate ratings, avoid suspensions, mislead users, circumvent
         subscription restrictions or engage in fraudulent activities.
@@ -437,7 +437,7 @@ const sections = [
     title: "Specific Use of the Platform",
     content: (
       <>
-        <p>You agree not to use Touchline to:</p>
+        <p>You agree not to use Serafine to:</p>
         <ul>
           <li>Harass, threaten or intimidate another person.</li>
           <li>Send unsolicited or abusive communications.</li>
@@ -456,9 +456,9 @@ const sections = [
     title: "Intellectual Property Rights",
     content: (
       <p>
-        All intellectual property relating to the Touchline name, branding,
+        All intellectual property relating to the Serafine name, branding,
         logos, website design, software and original Platform content
-        remains the property of Touchline or its respective licensors.
+        remains the property of Serafine or its respective licensors.
         Users may not reproduce, distribute or commercially exploit
         proprietary materials without prior written permission.
         This does not transfer ownership of content belonging to users
@@ -480,7 +480,7 @@ const sections = [
           <li>Scrape or extract information using unauthorised automated systems.</li>
         </ul>
         <p>
-          Touchline will take reasonable steps to protect the Platform,
+          Serafine will take reasonable steps to protect the Platform,
           but no online service can guarantee complete security.
         </p>
       </>
@@ -491,7 +491,7 @@ const sections = [
     title: "Warranties and Representations",
     content: (
       <p>
-        To the maximum extent permitted by applicable law, Touchline
+        To the maximum extent permitted by applicable law, Serafine
         provides the Platform on an "as available" basis. We do not
         guarantee uninterrupted availability, complete accuracy of
         user profiles or advertisements, error-free operation or
@@ -506,9 +506,9 @@ const sections = [
     title: "Limitation of Liability",
     content: (
       <p>
-        To the maximum extent permitted by applicable law, Touchline
+        To the maximum extent permitted by applicable law, Serafine
         shall not be liable for indirect or consequential losses arising
-        from the use of the Platform. Touchline is not responsible for
+        from the use of the Platform. Serafine is not responsible for
         independent agreements between clients and providers, the
         conduct of users, independently supplied services or third-party
         service interruptions. Nothing in this section excludes liability
@@ -525,7 +525,7 @@ const sections = [
         responsible for losses, claims and reasonable expenses arising
         directly from your unlawful use of the Platform, infringement
         of third-party rights or material breach of these Terms.
-        This does not extend to losses caused by Touchline's own
+        This does not extend to losses caused by Serafine's own
         unlawful conduct or negligence where such liability cannot
         legally be excluded.
       </p>
@@ -536,7 +536,7 @@ const sections = [
     title: "Suspension and Termination",
     content: (
       <p>
-        Touchline may suspend, restrict or terminate accounts where
+        Serafine may suspend, restrict or terminate accounts where
         users breach these Terms, engage in fraudulent or abusive
         conduct, create security risks or violate applicable law.
         Where reasonably practicable, affected users will be notified.
@@ -550,7 +550,7 @@ const sections = [
     title: "Force Majeure",
     content: (
       <p>
-        Touchline shall not be responsible for delays or failures caused
+        Serafine shall not be responsible for delays or failures caused
         by circumstances beyond its reasonable control, including
         natural disasters, government restrictions, power outages,
         telecommunications failures, cyberattacks, civil unrest or
@@ -565,7 +565,7 @@ const sections = [
     content: (
       <>
         <p>
-          Touchline operates in Zimbabwe and South Africa. Users must
+          Serafine operates in Zimbabwe and South Africa. Users must
           comply with applicable laws in the jurisdiction where they
           access or use the Platform.
         </p>
@@ -595,7 +595,7 @@ const sections = [
       <p>
         If a dispute arises, the parties should first attempt to resolve
         it through good-faith communication. Users should contact
-        Touchline through its official support channels. Where a dispute
+        Serafine through its official support channels. Where a dispute
         cannot be resolved informally, either party may pursue remedies
         through competent courts, regulatory authorities or applicable
         alternative dispute resolution procedures.
@@ -607,7 +607,7 @@ const sections = [
     title: "Amendments to These Terms",
     content: (
       <p>
-        Touchline may update these Terms from time to time. Updated
+        Serafine may update these Terms from time to time. Updated
         versions will be published on the Platform with a revised
         effective date. Where reasonably practicable, we will provide
         notice of material changes. Continued use of the Platform
@@ -632,7 +632,7 @@ const sections = [
     title: "Entire Agreement",
     content: (
       <p>
-        These Terms and Conditions, together with the Touchline Privacy
+        These Terms and Conditions, together with the Serafine Privacy
         Policy and applicable subscription or service-specific policies,
         constitute the agreement governing your use of the Platform
         and supersede previous agreements concerning its use, to the
@@ -650,7 +650,7 @@ const sections = [
           enquiries relating to these Terms, please contact our team.
         </p>
         <div className="mt-5 rounded-xl border border-[#b8924a]/20 bg-[#b8924a]/[0.04] p-5">
-          <p><strong>Business Name:</strong> Touchline</p>
+          <p><strong>Business Name:</strong> Serafine</p>
           <p><strong>Country of Registration:</strong>South Africa</p>
           <p><strong>Email:</strong> locallistzim@gmail.com</p>
         </div>
@@ -673,7 +673,7 @@ export default function TermsAndConditionsPage() {
             </div>
             <div>
               <span className="block text-lg font-semibold tracking-[0.22em]">
-                TOUCHLINE
+                Serafine
               </span>
               <span className="block text-[9px] tracking-[0.3em] text-[#b8924a]">
                 DISCOVER MORE
@@ -765,7 +765,7 @@ export default function TermsAndConditionsPage() {
               our policies and terms.
             </p>
             <a
-              href="mailto:support@touchline.com"
+              href="mailto:support@Serafine.com"
               className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-[#b8924a] hover:text-[#d3b477]"
             >
               Contact Support <ArrowUpRight size={14} />
@@ -778,7 +778,7 @@ export default function TermsAndConditionsPage() {
           <div className="mb-12 flex items-center justify-between border-b border-white/[0.08] pb-6">
             <div>
               <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#b8924a]">
-                Touchline Legal
+                Serafine Legal
               </p>
               <h2 className="mt-2 font-serif text-2xl md:text-3xl">
                 Website Terms of Use
@@ -823,7 +823,7 @@ export default function TermsAndConditionsPage() {
 
               <h3 className="font-serif text-2xl">
                 Thank you for choosing{" "}
-                <span className="italic text-[#b8924a]">Touchline.</span>
+                <span className="italic text-[#b8924a]">Serafine.</span>
               </h3>
 
               <p className="mt-3 max-w-md text-xs leading-7 text-[#f0ebe0]/40">
@@ -835,7 +835,7 @@ export default function TermsAndConditionsPage() {
                 href="/"
                 className="mt-8 inline-flex items-center gap-3 rounded-lg bg-[#b8924a] px-7 py-3.5 text-xs font-bold uppercase tracking-widest text-[#050403] transition hover:bg-[#d3b477]"
               >
-                Return to Touchline
+                Return to Serafine
                 <ArrowUpRight size={15} />
               </Link>
             </div>
@@ -848,10 +848,10 @@ export default function TermsAndConditionsPage() {
         <div className="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-5 px-5 py-8 text-center md:flex-row md:px-10 md:text-left">
           <div>
             <p className="text-sm font-semibold tracking-[0.2em]">
-              TOUCHLINE<span className="text-[#b8924a]">.</span>
+              Serafine<span className="text-[#b8924a]">.</span>
             </p>
             <p className="mt-1 text-[10px] text-[#f0ebe0]/30">
-              © {new Date().getFullYear()} Touchline. All rights reserved.
+              © {new Date().getFullYear()} Serafine. All rights reserved.
             </p>
           </div>
 
@@ -862,7 +862,7 @@ export default function TermsAndConditionsPage() {
             <Link href="/terms-and-conditions" className="text-[#b8924a]">
               Terms & Conditions
             </Link>
-            <a href="mailto:support@touchline.com" className="transition hover:text-[#b8924a]">
+            <a href="mailto:support@Serafine.com" className="transition hover:text-[#b8924a]">
               Contact
             </a>
           </div>

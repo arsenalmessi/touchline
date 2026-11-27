@@ -90,7 +90,7 @@ export default function RegisterWithBg({
               href="/"
               className="inline-block font-serif text-2xl tracking-[0.25em] text-[#d4af71]"
             >
-              Touchline
+              Serafine
             </Link>
           </div>
 

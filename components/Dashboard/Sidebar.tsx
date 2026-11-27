@@ -168,7 +168,7 @@ export default function Sidebar({
 
             <div className="flex flex-col">
               <span className="text-lg font-semibold tracking-[0.18em] text-[#F0EBE0] transition-colors group-hover:text-[#B8924A]">
-                TOUCHLINE
+                Serafine
               </span>
               <span className="text-[9px] font-medium tracking-[0.25em] text-[#8C8375]">
                 WELLNESS & CARE

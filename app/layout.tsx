@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Touchline",
-  description: "Touchline",
+  title: "Serafine",
+  description: "Serafine",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

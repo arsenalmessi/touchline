@@ -268,7 +268,7 @@ export default async function WorkerDashboard({ session }: Props) {
         <section className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-xs font-semibold tracking-[0.25em] text-[#B8924A]">
-              Touchline / WORKSPACE
+              Serafine / WORKSPACE
             </p>
 
             <h1 className="mt-2 text-2xl font-semibold tracking-tight text-[#F0EBE0] sm:text-3xl">

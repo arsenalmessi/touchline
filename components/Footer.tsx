@@ -67,7 +67,7 @@ const Footer = () => {
                 </div>
 
                 <span className="font-cormorant text-2xl tracking-[4px] uppercase text-[#f5e8d0]">
-                  Touchline
+                  Serafine
                 </span>
               </Link>
 
@@ -97,10 +97,10 @@ const Footer = () => {
                 <Mail className="w-4 h-4 text-[#c98833] shrink-0" />
 
                 <a
-                  href="mailto:hello@Touchline.co.zw"
+                  href="mailto:hello@Serafine.co.zw"
                   className="font-sans text-xs font-light hover:text-[#c98833] transition-colors"
                 >
-                  hello@Touchline.co.zw
+                  hello@Serafine.co.zw
                 </a>
               </div>
 
@@ -131,7 +131,7 @@ const Footer = () => {
               </p>
 
               <h3 className="font-cormorant text-2xl font-light text-[#f5e8d0]">
-                Discover Touchline
+                Discover Serafine
               </h3>
             </div>
 
@@ -191,7 +191,7 @@ const Footer = () => {
             <p className="font-sans text-xs text-[#756451] font-light leading-7">
               Are you an independent lifestyle professional?
               Connect with a discerning audience and showcase
-              your profile on Touchline.
+              your profile on Serafine.
             </p>
 
             {/* Divider */}
@@ -239,7 +239,7 @@ const Footer = () => {
             <div className="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
 
               <span className="font-cormorant text-lg tracking-[3px] text-[#f5e8d0] uppercase">
-                Touchline
+                Serafine
               </span>
 
               <span className="hidden sm:block text-[#3a2b1b]">
@@ -247,7 +247,7 @@ const Footer = () => {
               </span>
 
               <p className="font-sans text-[9px] tracking-[1px] text-[#5b4936]">
-                © {new Date().getFullYear()} Touchline. All rights reserved.
+                © {new Date().getFullYear()} Serafine. All rights reserved.
               </p>
 
             </div>

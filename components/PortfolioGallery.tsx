@@ -189,7 +189,7 @@ export default function PortfolioGallery({
             <div className="flex shrink-0 items-center justify-between border-b border-white/10 bg-[#080706] px-4 py-4 sm:px-8">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D6AD65]">
-                  Touchline PORTFOLIO
+                  Serafine PORTFOLIO
                 </p>
 
                 <p className="mt-1 text-[11px] text-[#807969]">

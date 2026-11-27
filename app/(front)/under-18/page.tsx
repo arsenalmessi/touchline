@@ -15,7 +15,7 @@ export default function Under18Page() {
         </div>
 
         <p className="font-cormorant text-3xl tracking-[5px] uppercase mb-8">
-          Touchline
+          Serafine
         </p>
 
         <h1 className="font-cormorant text-4xl mb-5">

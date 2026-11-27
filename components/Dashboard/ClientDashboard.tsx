@@ -523,7 +523,7 @@ export default async function ClientDashboard({
         <div className="mt-8 border-t border-[#2a2318] pt-5 flex flex-col sm:flex-row items-center justify-between gap-3">
 
           <p className="text-[10px] text-[#6b5e50] uppercase tracking-[0.15em]">
-            Touchline — Your Services, Your Choice.
+            Serafine — Your Services, Your Choice.
           </p>
 
           <Link

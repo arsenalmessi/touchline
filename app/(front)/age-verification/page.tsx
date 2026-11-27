@@ -61,7 +61,7 @@ export default function AgeVerificationPage() {
           </div>
 
           <p className="font-cormorant text-3xl tracking-[5px] uppercase text-[#e8d5b8]">
-            Touchline
+            Serafine
           </p>
 
           <p className="text-[9px] tracking-[4px] uppercase text-[#8a6a4a] mt-3">
@@ -91,7 +91,7 @@ export default function AgeVerificationPage() {
             </h1>
 
             <p className="text-sm leading-7 text-[#9a8066] font-light max-w-sm mx-auto">
-              Touchline is intended exclusively for adults aged 18 and
+              Serafine is intended exclusively for adults aged 18 and
               above. Please confirm your age before continuing.
             </p>
           </div>
@@ -140,7 +140,7 @@ export default function AgeVerificationPage() {
         </div>
 
         <p className="text-center text-[8px] tracking-[2px] uppercase text-[#51402e] mt-8">
-          © {new Date().getFullYear()} Touchline. All rights reserved.
+          © {new Date().getFullYear()} Serafine. All rights reserved.
         </p>
 
       </div>

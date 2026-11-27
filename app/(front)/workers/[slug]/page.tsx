@@ -559,7 +559,7 @@ export default async function WorkerProfilePage(props: any) {
           <Sparkles className="h-3 w-3 text-[#B8924A]/60" />
 
           <p className="text-[9px] font-medium uppercase tracking-[0.3em] text-[#807969]">
-            Touchline · WELLNESS & CARE
+            Serafine · WELLNESS & CARE
           </p>
         </footer>
       </div>

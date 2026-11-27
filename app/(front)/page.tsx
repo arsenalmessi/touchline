@@ -9,11 +9,11 @@ export default async function Home() {
     <>
       <Head>
         <title>
-          Touchline
+          Serafine
         </title>
         <meta
           name="description"
-          content="Touchline connects care workers, and clients"
+          content="Serafine connects care workers, and clients"
         />
         
       </Head>
