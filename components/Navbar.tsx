@@ -432,7 +432,7 @@ const Navbar = ({ session }: NavbarProps) => {
         <nav className={`shiftly-navbar${scrolled ? ' scrolled' : ''}`}>
 
           <Link href="/" className="shiftly-brand">
-            Touch<span>line</span>
+            Sera<span>fine</span>
           </Link>
 
           {/* Desktop navigation */}
